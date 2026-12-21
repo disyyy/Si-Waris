@@ -1,0 +1,9 @@
+{
+  "name": "siwaris",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Kalkulator waris Islam (faraid) berbasis web",
+  "scripts": {
+    "test": "node --test"
+  }
+}
